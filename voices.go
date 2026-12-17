@@ -56,6 +56,8 @@ func (t *EdgeTTS) fetchVoices(ctx context.Context) ([]Voice, error) {
 	for attempt := 0; ; attempt++ {
 		url := t.voicesURL +
 			"?TrustedClientToken=" + TrustedClientToken +
+			// NOTE: api.msedgeservices.com reads the token from here; speech.platform.bing.com ignores it.
+			"&Ocp-Apim-Subscription-Key=" + TrustedClientToken +
 			"&Sec-MS-GEC=" + secMSGEC(now()) +
 			"&Sec-MS-GEC-Version=" + t.secMSGECVersion
 		req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)

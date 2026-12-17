@@ -374,7 +374,8 @@ func TestNormalizesTheVoicesLikeTheNodePackage(t *testing.T) {
 		t.Fatalf("voices =\n%s\nwant\n%s", got, normalizedVoices)
 	}
 	req := svc.voiceRequests[0]
-	if req.URL.Query().Get("TrustedClientToken") != TrustedClientToken || req.URL.Query().Get("Sec-MS-GEC") == "" {
+	if q := req.URL.Query(); q.Get("TrustedClientToken") != TrustedClientToken ||
+		q.Get("Ocp-Apim-Subscription-Key") != TrustedClientToken || q.Get("Sec-MS-GEC") == "" {
 		t.Errorf("query = %s", req.URL.RawQuery)
 	}
 	if req.Header.Get("Accept-Encoding") != "identity" || req.Header.Get("Sec-CH-UA") == "" {
