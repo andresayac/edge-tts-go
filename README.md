@@ -4,15 +4,16 @@
 
 **edge-tts-go** turns text into natural-sounding speech with the online text-to-speech service of Microsoft Edge, without Edge, Windows or an API key.
 
-## Available in three languages
+## Available in four languages
 
-The same library for the Edge text-to-speech service, in Node.js, PHP and Go:
+The same library for the Edge text-to-speech service, in Node.js, PHP, Go and Rust:
 
 | Language | Install | Repository |
 | --- | --- | --- |
 | Node.js and browsers | `npm install @andresaya/edge-tts` | [andresayac/edge-tts](https://github.com/andresayac/edge-tts) |
 | PHP | `composer require afaya/edge-tts` | [andresayac/edge-tts-php](https://github.com/andresayac/edge-tts-php) |
 | **Go** (this one) | `go get github.com/andresayac/edge-tts-go` | [andresayac/edge-tts-go](https://github.com/andresayac/edge-tts-go) |
+| Rust | `cargo add edge-tts` | [andresayac/edge-tts-rust](https://github.com/andresayac/edge-tts-rust) |
 
 ## Features
 
