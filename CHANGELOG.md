@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.1
+
+- Headers and `SecMSGECVersion` match Edge 159 (`1-159.0.4402.55`).
+
 ## v0.2.0
 
 Everything from v0.1 keeps compiling: `WordBoundary` is now an alias of the new `Boundary` type, with the same fields and methods.

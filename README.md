@@ -109,7 +109,7 @@ Every option is optional. The defaults come from the constants of the package, s
 tts := edgetts.New(
 	edgetts.WithWSSURL("wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1"),
 	edgetts.WithVoicesURL("https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list"),
-	edgetts.WithSecMSGECVersion("1-155.0.4283.45"),
+	edgetts.WithSecMSGECVersion("1-159.0.4402.55"),
 	edgetts.WithHeader("User-Agent", "..."), // added to the default headers, or replacing one
 	edgetts.WithTimeout(30*time.Second),     // without data from the service
 	edgetts.WithVoicesCacheTTL(10*time.Minute), // 0 fetches the voice list every time

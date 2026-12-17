@@ -11,9 +11,9 @@ const (
 	WSSURL    = "wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1"
 	VoicesURL = "https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list"
 
-	ChromiumFullVersion  = "155.0.0.0"
-	ChromiumMajorVersion = "155"
-	SecMSGECVersion      = "1-155.0.4283.45"
+	ChromiumFullVersion  = "159.0.0.0"
+	ChromiumMajorVersion = "159"
+	SecMSGECVersion      = "1-159.0.4402.55"
 
 	// DefaultVoice is used when Synthesize or Stream get an empty voice.
 	DefaultVoice = "en-US-AnaNeural"
@@ -57,7 +57,7 @@ func wssHeaders() http.Header {
 
 func voiceHeaders() http.Header {
 	h := baseHeaders()
-	h.Set("Sec-CH-UA", `"Microsoft Edge";v="`+ChromiumMajorVersion+`", "Chromium";v="`+ChromiumMajorVersion+`", "Not(A:Brand";v="24"`)
+	h.Set("Sec-CH-UA", `"Microsoft Edge";v="`+ChromiumMajorVersion+`", "Not/A)Brand";v="8", "Chromium";v="`+ChromiumMajorVersion+`"`)
 	h.Set("Sec-CH-UA-Mobile", "?0")
 	h.Set("Sec-CH-UA-Platform", `"Windows"`)
 	h.Set("Accept", "*/*")
