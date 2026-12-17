@@ -118,6 +118,8 @@ tts := edgetts.New(
 
 A `context` bounds a whole call; `WithTimeout` only how long the service may stay silent.
 
+The defaults match Edge 159. Edge 159 reads the voice list from `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, and since v0.2.1 `WithVoicesURL` can point there too. The default stays on `speech.platform.bing.com` because the new list describes the voices differently: other `VoiceTag` values, often empty, and names such as "Andrew Multilingual" instead of "AndrewMultilingual".
+
 ### Voices
 
 ```go
